@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<title>Urban Data Platform - WebGIS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; }
+  #map { height: 100vh; }
+  .panel {
+    position: absolute; top: 10px; right: 10px; z-index: 1000;
+    background: white; padding: 10px 14px; border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,0,0,.3); font-size: 13px; max-width: 260px;
+  }
+  .panel h3 { margin: 0 0 6px; font-size: 14px; }
+  .panel a { display:block; margin-top:6px; }
+  #info { position:absolute; bottom:10px; left:10px; z-index:1000; background:white;
+    padding:8px 12px; border-radius:8px; box-shadow:0 1px 6px rgba(0,0,0,.3); font-size:13px; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="panel">
+  <h3>Urban Data Platform</h3>
+  Districts: WMS layer (core.district)<br/>
+  Assets: WFS via backend proxy (core.asset)<br/>
+  Click a district polygon for a WMS GetFeatureInfo query.
+  <a href="/dashboard">-> Dashboard</a>
+</div>
+<div id="info">Click on a district to query it (OGC GetFeatureInfo)</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const GEOSERVER_WMS = "http://localhost:8080/geoserver/udp/wms";
+
+const map = L.map('map').setView([52.375, 9.74], 12);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+
+// --- OGC WMS layer: GeoServer renders the polygons server-side and
+// returns map tiles as images. Leaflet just displays them -- no
+// geometry ever reaches the browser for this layer.
+const districtWms = L.tileLayer.wms(GEOSERVER_WMS, {
+  layers: 'udp:district',
+  format: 'image/png',
+  transparent: true,
+  version: '1.3.0'
+}).addTo(map);
+
+// --- Assets via our backend's WFS proxy (actual GeoJSON features,
+// so we can style/cluster/click them individually in the browser).
+const colors = {
+  spielplatz: '#e63946', baum: '#2a9d8f',
+  ladesaeule: '#f4a261', fahrradabstellanlage: '#264653'
+};
+
+fetch('/api/geo/assets')
+  .then(r => r.json())
+  .then(geojson => {
+    L.geoJSON(geojson, {
+      pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
+        radius: 5,
+        color: colors[feature.properties.asset_type] || '#888',
+        fillColor: colors[feature.properties.asset_type] || '#888',
+        fillOpacity: 0.8,
+        weight: 1
+      }),
+      onEachFeature: (feature, layer) => {
+        const p = feature.properties;
+        layer.bindPopup(`<b>${p.asset_type}</b><br/>${p.name}<br/>Zustand: ${p.condition}`);
+      }
+    }).addTo(map);
+  })
+  .catch(err => {
+    document.getElementById('info').innerText =
+      'Could not load assets from /api/geo/assets - is the stack fully up?';
+    console.error(err);
+  });
+
+// --- OGC WMS GetFeatureInfo: ask GeoServer "what feature is at this
+// pixel?" the same way a desktop GIS "identify" tool works.
+map.on('click', function (e) {
+  const point = map.latLngToContainerPoint(e.latlng, map.getZoom());
+  const size = map.getSize();
+  const bounds = map.getBounds();
+  const bbox = [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()].join(',');
+
+  const url = GEOSERVER_WMS + '?' + new URLSearchParams({
+    service: 'WMS', version: '1.3.0', request: 'GetFeatureInfo',
+    layers: 'udp:district', query_layers: 'udp:district',
+    crs: 'EPSG:4326', bbox: bbox,
+    width: size.x, height: size.y,
+    i: Math.round(point.x), j: Math.round(point.y),
+    info_format: 'application/json'
+  });
+
+  fetch(url).then(r => r.json()).then(data => {
+    const info = document.getElementById('info');
+    if (data.features && data.features.length) {
+      const p = data.features[0].properties;
+      info.innerHTML = `<b>${p.name}</b> (${p.stadtbezirk}) - ${p.area_km2} km2`;
+    } else {
+      info.innerText = 'No district here.';
+    }
+  });
+});
+</script>
+</body>
+</html>

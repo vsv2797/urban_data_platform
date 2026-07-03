@@ -1,0 +1,345 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mitte",
+        "stadtbezirk": "Mitte"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.728200000000001,
+              52.3659
+            ],
+            [
+              9.7482,
+              52.3659
+            ],
+            [
+              9.7482,
+              52.3859
+            ],
+            [
+              9.728200000000001,
+              52.3859
+            ],
+            [
+              9.728200000000001,
+              52.3659
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nordstadt",
+        "stadtbezirk": "Mitte"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.72,
+              52.379000000000005
+            ],
+            [
+              9.74,
+              52.379000000000005
+            ],
+            [
+              9.74,
+              52.399
+            ],
+            [
+              9.72,
+              52.399
+            ],
+            [
+              9.72,
+              52.379000000000005
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Linden-Mitte",
+        "stadtbezirk": "Linden-Limmer"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.691,
+              52.3605
+            ],
+            [
+              9.711,
+              52.3605
+            ],
+            [
+              9.711,
+              52.3805
+            ],
+            [
+              9.691,
+              52.3805
+            ],
+            [
+              9.691,
+              52.3605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Suedstadt",
+        "stadtbezirk": "Suedstadt-Bult"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.742,
+              52.35
+            ],
+            [
+              9.762,
+              52.35
+            ],
+            [
+              9.762,
+              52.37
+            ],
+            [
+              9.742,
+              52.37
+            ],
+            [
+              9.742,
+              52.35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vahrenwald",
+        "stadtbezirk": "Vahrenwald-List"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.742,
+              52.385000000000005
+            ],
+            [
+              9.762,
+              52.385000000000005
+            ],
+            [
+              9.762,
+              52.405
+            ],
+            [
+              9.742,
+              52.405
+            ],
+            [
+              9.742,
+              52.385000000000005
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "List",
+        "stadtbezirk": "Vahrenwald-List"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.745000000000001,
+              52.375
+            ],
+            [
+              9.765,
+              52.375
+            ],
+            [
+              9.765,
+              52.394999999999996
+            ],
+            [
+              9.745000000000001,
+              52.394999999999996
+            ],
+            [
+              9.745000000000001,
+              52.375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kleefeld",
+        "stadtbezirk": "Buchholz-Kleefeld"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.762,
+              52.38
+            ],
+            [
+              9.782,
+              52.38
+            ],
+            [
+              9.782,
+              52.4
+            ],
+            [
+              9.762,
+              52.4
+            ],
+            [
+              9.762,
+              52.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Doehren",
+        "stadtbezirk": "Doehren-Wuelfel"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.745000000000001,
+              52.34
+            ],
+            [
+              9.765,
+              52.34
+            ],
+            [
+              9.765,
+              52.36
+            ],
+            [
+              9.745000000000001,
+              52.36
+            ],
+            [
+              9.745000000000001,
+              52.34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ricklingen",
+        "stadtbezirk": "Ricklingen"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.68,
+              52.34
+            ],
+            [
+              9.7,
+              52.34
+            ],
+            [
+              9.7,
+              52.36
+            ],
+            [
+              9.68,
+              52.36
+            ],
+            [
+              9.68,
+              52.34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bothfeld",
+        "stadtbezirk": "Bothfeld-Vahrenheide"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.78,
+              52.4
+            ],
+            [
+              9.799999999999999,
+              52.4
+            ],
+            [
+              9.799999999999999,
+              52.419999999999995
+            ],
+            [
+              9.78,
+              52.419999999999995
+            ],
+            [
+              9.78,
+              52.4
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

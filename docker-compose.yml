@@ -1,0 +1,66 @@
+version: "3.9"
+
+# ------------------------------------------------------------------
+# Urban Data Platform & GDI Architecture Prototype
+#
+# 3 containers = 3 layers of the architecture:
+#   db        -> PostGIS: spatial data storage + spatial SQL engine
+#   geoserver -> publishes tables/views as OGC services (WMS/WFS)
+#   app       -> FastAPI: WebGIS page + dashboard API (your "data products")
+# ------------------------------------------------------------------
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: udp_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: urbandata
+      POSTGRES_USER: udp
+      POSTGRES_PASSWORD: udp_pw
+    ports:
+      - "5432:5432"          # so you can also connect QGIS directly
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d   # auto-runs on first boot
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U udp -d urbandata"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  geoserver:
+    image: kartoza/geoserver:2.24.2
+    container_name: udp_geoserver
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      GEOSERVER_ADMIN_USER: admin
+      GEOSERVER_ADMIN_PASSWORD: geoserver
+      INITIAL_MEMORY: 512M
+      MAX_MEMORY: 1G
+    ports:
+      - "8080:8080"
+    volumes:
+      - geoserver_data:/opt/geoserver/data_dir
+
+  app:
+    build: ./app
+    container_name: udp_app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://udp:udp_pw@db:5432/urbandata
+      GEOSERVER_URL: http://geoserver:8080/geoserver
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./app:/app
+
+volumes:
+  pgdata:
+  geoserver_data:

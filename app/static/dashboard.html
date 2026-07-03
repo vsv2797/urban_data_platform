@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<title>Urban Data Platform - Dashboard</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f5f6f8; color: #222; }
+  header { background: #1d3557; color: white; padding: 16px 24px; }
+  header a { color: #a8dadc; text-decoration: none; margin-left: 16px; font-size: 13px; }
+  main { padding: 24px; max-width: 1100px; margin: 0 auto; }
+  .cards { display: flex; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+  .card { background: white; border-radius: 10px; padding: 16px 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); flex: 1; min-width: 160px; }
+  .card .num { font-size: 28px; font-weight: 700; color: #1d3557; }
+  .card .label { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: .03em; }
+  .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .chart-box { background: white; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; }
+  th { color: #666; font-weight: 600; }
+  @media (max-width: 800px) { .charts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  Urban Data Platform - Dashboard
+  <a href="/webgis">WebGIS -></a>
+</header>
+<main>
+  <div class="cards" id="cards"></div>
+  <div class="charts">
+    <div class="chart-box"><canvas id="chartAssetsPerDistrict"></canvas></div>
+    <div class="chart-box"><canvas id="chartByType"></canvas></div>
+  </div>
+  <div class="chart-box" style="margin-top:20px;">
+    <h3 style="margin-top:0;">Districts (marts.district_summary)</h3>
+    <table id="districtTable">
+      <thead><tr><th>Stadtteil</th><th>Bezirk</th><th>Fläche km²</th><th>Assets</th><th>Assets/km²</th><th>schlecht</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</main>
+
+<script src="/static/chart.umd.min.js"></script>
+<script>
+window.onerror = function(message, source, lineno, colno, error) {
+  const errDiv = document.createElement('div');
+  errDiv.id = 'js-error-banner';
+  errDiv.style.color = 'red';
+  errDiv.style.padding = '14px';
+  errDiv.style.background = '#ffeeee';
+  errDiv.style.border = '1px solid red';
+  errDiv.style.margin = '20px';
+  errDiv.style.borderRadius = '8px';
+  errDiv.style.fontSize = '14px';
+  errDiv.innerText = `JavaScript Error: ${message} (Line ${lineno}, Col ${colno})`;
+  document.body.insertBefore(errDiv, document.body.firstChild);
+  return false;
+};
+
+window.onunhandledrejection = function(event) {
+  const errDiv = document.createElement('div');
+  errDiv.id = 'js-error-banner';
+  errDiv.style.color = 'red';
+  errDiv.style.padding = '14px';
+  errDiv.style.background = '#ffeeee';
+  errDiv.style.border = '1px solid red';
+  errDiv.style.margin = '20px';
+  errDiv.style.borderRadius = '8px';
+  errDiv.style.fontSize = '14px';
+  errDiv.innerText = `Unhandled Promise Rejection: ${event.reason}`;
+  document.body.insertBefore(errDiv, document.body.firstChild);
+};
+
+async function load() {
+  try {
+    const [districts, byType] = await Promise.all([
+      fetch('/api/districts/summary').then(r => r.json()),
+      fetch('/api/assets/by-type').then(r => r.json())
+    ]);
+
+    // --- summary cards ---
+    const totalAssets = districts.reduce((s, d) => s + (d.asset_count || 0), 0);
+    const totalPoor = districts.reduce((s, d) => s + (d.assets_condition_poor || 0), 0);
+    const totalArea = districts.reduce((s, d) => s + parseFloat(d.area_km2 || 0), 0);
+    document.getElementById('cards').innerHTML = `
+      <div class="card"><div class="num">${districts.length}</div><div class="label">Stadtteile</div></div>
+      <div class="card"><div class="num">${totalAssets}</div><div class="label">Assets gesamt</div></div>
+      <div class="card"><div class="num">${totalPoor}</div><div class="label">Zustand "schlecht"</div></div>
+      <div class="card"><div class="num">${totalArea.toFixed(1)}</div><div class="label">km² erfasst</div></div>
+    `;
+
+    // --- chart 1: assets per district ---
+    new Chart(document.getElementById('chartAssetsPerDistrict'), {
+      type: 'bar',
+      data: {
+        labels: districts.map(d => d.name),
+        datasets: [{ label: 'Assets pro Stadtteil', data: districts.map(d => d.asset_count), backgroundColor: '#457b9d' }]
+      },
+      options: { plugins: { title: { display: true, text: 'Assets pro Stadtteil' } } }
+    });
+
+    // --- chart 2: assets by type, city-wide ---
+    new Chart(document.getElementById('chartByType'), {
+      type: 'doughnut',
+      data: {
+        labels: byType.map(t => t.asset_type),
+        datasets: [{ data: byType.map(t => t.total), backgroundColor: ['#e63946', '#2a9d8f', '#f4a261', '#264653', '#a8dadc'] }]
+      },
+      options: { plugins: { title: { display: true, text: 'Asset-Typen (gesamte Stadt)' } } }
+    });
+
+    // --- table ---
+    const tbody = document.querySelector('#districtTable tbody');
+    tbody.innerHTML = districts.map(d => `
+      <tr>
+        <td>${d.name}</td><td>${d.stadtbezirk}</td><td>${d.area_km2}</td>
+        <td>${d.asset_count}</td><td>${d.assets_per_km2 ?? '-'}</td><td>${d.assets_condition_poor}</td>
+      </tr>`).join('');
+  } catch (err) {
+    const errDiv = document.createElement('div');
+    errDiv.id = 'js-error-banner';
+    errDiv.style.color = 'red';
+    errDiv.style.padding = '14px';
+    errDiv.style.background = '#ffeeee';
+    errDiv.style.border = '1px solid red';
+    errDiv.style.margin = '20px';
+    errDiv.style.borderRadius = '8px';
+    errDiv.style.fontSize = '14px';
+    errDiv.innerText = `Error in load(): ${err.message}\n${err.stack || ''}`;
+    document.body.insertBefore(errDiv, document.body.firstChild);
+  }
+}
+load();
+</script>
+</body>
+</html>

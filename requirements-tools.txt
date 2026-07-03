@@ -1,0 +1,6 @@
+# For running etl/load_data.py, etl/generate_sample_data.py and
+# geoserver/publish_layers.py from your host machine (outside Docker).
+psycopg2-binary
+requests
+pyshp
+

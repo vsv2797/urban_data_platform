@@ -1,0 +1,2105 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_000",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.756731,
+          52.342001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_001",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.706785,
+          52.398918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_002",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.730631,
+          52.342384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_003",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.740643,
+          52.342123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_004",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.757986,
+          52.383595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_005",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.750712,
+          52.404754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_006",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.763777,
+          52.36722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_007",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.794866,
+          52.366928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_008",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.691606,
+          52.4078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_009",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.767568,
+          52.382898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_010",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.746245,
+          52.406352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_011",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.703075,
+          52.345564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_012",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.798227,
+          52.408425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_013",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.713357,
+          52.390855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_014",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.724422,
+          52.356761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_015",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.792399,
+          52.391843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_016",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.767495,
+          52.353072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_017",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.798743,
+          52.3912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_018",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.718914,
+          52.401465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_019",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.778616,
+          52.404404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_020",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.687943,
+          52.413051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_021",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.758653,
+          52.371651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_022",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.711786,
+          52.35973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_023",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.75015,
+          52.411826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_024",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.706318,
+          52.419803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_025",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.770694,
+          52.408888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_026",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.699198,
+          52.394438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_027",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.725794,
+          52.41969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_028",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.783294,
+          52.340918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_029",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.786175,
+          52.40007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_030",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.71522,
+          52.352653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_031",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.785102,
+          52.361071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_032",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.789515,
+          52.409641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_033",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.74092,
+          52.355913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_034",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.744725,
+          52.40229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_035",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.718899,
+          52.341558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_036",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.708734,
+          52.35927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_037",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.767829,
+          52.405282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_038",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.75917,
+          52.415748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_039",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.743321,
+          52.388528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_040",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.770632,
+          52.395189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_041",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.799418,
+          52.39199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_042",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.734178,
+          52.359832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_043",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.682524,
+          52.384314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_044",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.688519,
+          52.390488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_045",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.78865,
+          52.408771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_046",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.708561,
+          52.393518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_047",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.695877,
+          52.414841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_048",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.774154,
+          52.4046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_049",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.691632,
+          52.374484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_050",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.736043,
+          52.398326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_051",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.728315,
+          52.367144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_052",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702991,
+          52.382903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_053",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702019,
+          52.37701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_054",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.776963,
+          52.408477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_055",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.758257,
+          52.383247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_056",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.791164,
+          52.407896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_057",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.738277,
+          52.3571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_058",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.699756,
+          52.340172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_059",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.791182,
+          52.40281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_060",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.763591,
+          52.39844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_061",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702788,
+          52.357416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_062",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.768288,
+          52.344877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_063",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.686017,
+          52.378143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_064",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.795293,
+          52.346409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_065",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.751404,
+          52.394017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_066",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.694386,
+          52.411223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_067",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.751342,
+          52.389551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_068",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.750041,
+          52.381823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_069",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.760367,
+          52.365135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_070",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.695705,
+          52.39164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_071",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.791482,
+          52.414859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_072",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.754539,
+          52.385039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_073",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.744516,
+          52.380471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_074",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.785704,
+          52.410342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_075",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.69893,
+          52.4067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_076",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.798062,
+          52.404568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_077",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.778052,
+          52.36395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_078",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.711736,
+          52.411177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_079",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.713811,
+          52.35685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_080",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7625,
+          52.408233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_081",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.78864,
+          52.407688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_082",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.730829,
+          52.362134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_083",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.772534,
+          52.390969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_084",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.768948,
+          52.384134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_085",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.68116,
+          52.34602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_086",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.684323,
+          52.369537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_087",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.695293,
+          52.364661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_088",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.705209,
+          52.359962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_089",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.773614,
+          52.410731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_090",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.769937,
+          52.414061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_091",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.797145,
+          52.404862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_092",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.701523,
+          52.413959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_093",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.783688,
+          52.40486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_094",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.774485,
+          52.348648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_095",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.706692,
+          52.405327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_096",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.716623,
+          52.403628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_097",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.68284,
+          52.35545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_098",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.783722,
+          52.417351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_099",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.756978,
+          52.371974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_100",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.693841,
+          52.417632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_101",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.795504,
+          52.361237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_102",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.732148,
+          52.398284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_103",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.752745,
+          52.380914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_104",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702809,
+          52.343551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_105",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.74239,
+          52.404521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_106",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.731756,
+          52.41591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_107",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.71767,
+          52.407841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_108",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.717114,
+          52.372671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_109",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.715479,
+          52.350183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_110",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.792844,
+          52.394185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_111",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.748293,
+          52.372486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_112",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.71443,
+          52.374391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_113",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.733014,
+          52.39405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_114",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.700363,
+          52.346784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_115",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.778211,
+          52.400091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_116",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.776788,
+          52.351788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_117",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.798072,
+          52.388902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_118",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.729733,
+          52.390381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_119",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.763563,
+          52.37955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_120",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.758727,
+          52.340444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_121",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.706261,
+          52.404329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_122",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.746889,
+          52.413398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_123",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.696001,
+          52.377171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_124",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.753518,
+          52.397542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_125",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.73351,
+          52.352733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_126",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.711103,
+          52.359779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_127",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.738152,
+          52.35914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "ladesaeule",
+        "name": "ladesaeule_128",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.765625,
+          52.358759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_129",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.787163,
+          52.346446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_130",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.725964,
+          52.352224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_131",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.729784,
+          52.366471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_132",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.687472,
+          52.406631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_133",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.793527,
+          52.341563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_134",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.680708,
+          52.368141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_135",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.744586,
+          52.398771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_136",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.706331,
+          52.374867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "fahrradabstellanlage",
+        "name": "fahrradabstellanlage_137",
+        "condition": "schlecht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.720336,
+          52.394331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "baum",
+        "name": "baum_138",
+        "condition": "mittel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.699805,
+          52.377391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "asset_type": "spielplatz",
+        "name": "spielplatz_139",
+        "condition": "gut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.744095,
+          52.412554
+        ]
+      }
+    }
+  ]
+}
