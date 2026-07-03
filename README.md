@@ -178,11 +178,3 @@ considered and why.
 - **Assets don't appear on the map**: check `docker compose logs app`
   and confirm `/api/geo/assets` returns GeoJSON directly in your
   browser first.
-
-## Talking about this in interviews
-
-You can honestly describe: schema-layered data validation pipelines,
-spatial joins in SQL, the WMS/WFS distinction and when to use each,
-CORS/proxy patterns for geo-services, and a documented alternatives
-comparison (below) — all backed by a repo you can walk through, not
-just a CV bullet.
