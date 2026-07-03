@@ -19,4 +19,10 @@ wheels/
 *.zip
 SKH20_Schulstandorte/
 SKH20_historisch/
+SKH5_Statistische_Gliederung/
 data/raw/
+
+# Local-only documentation files (hidden from public GitHub)
+docs/generate_pdf.py
+docs/GDI_Documentation.pdf
+docs/architecture-decisions.md

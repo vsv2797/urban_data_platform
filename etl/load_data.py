@@ -1,5 +1,5 @@
 """
-load_data.py -- the full data flow described on the CV, as runnable code:
+load_data.py -- the full data flow as runnable code:
 
     Datenimport -> Validierung -> Spatial-SQL-Verarbeitung -> Bereitstellung
 

@@ -15,10 +15,6 @@ CREATE EXTENSION IF NOT EXISTS postgis_topology;
 --   staging -> validated / repaired geometries, deduplicated, still 1:1 with raw
 --   core    -> typed, normalized, business-modeled tables (the "truth")
 --   marts   -> pre-aggregated, dashboard/analysis-ready data products
---
--- This separation is why you can say on your CV "Modellierte zentrale
--- Geodatenflüsse von Datenimport, Validierung ... bis zur Bereitstellung":
--- each schema IS one stage of that pipeline.
 -- ------------------------------------------------------------
 CREATE SCHEMA IF NOT EXISTS raw;
 CREATE SCHEMA IF NOT EXISTS staging;

@@ -3,10 +3,9 @@ publish_layers.py
 
 GeoServer's normal workflow is done by clicking through its web admin UI.
 This script does the same thing via GeoServer's REST API instead, so the
-whole "publish as OGC services" step is reproducible and scriptable
-(the CV bullet "OGC-Diensten" comes alive here: after this runs, the
-data is available as both WMS -- rendered map tiles -- and WFS --
-raw features you can query/filter -- over HTTP).
+whole "publish as OGC services" step is reproducible and scriptable:
+after this runs, the data is available as both WMS -- rendered map tiles
+-- and WFS -- raw features you can query/filter -- over HTTP.
 
 Usage (run from your host, after `docker compose up`):
     pip install requests

@@ -1,9 +1,6 @@
 # Urban Data Platform & GDI Architecture Prototype
 
-A working, minimal implementation of what your CV bullet describes: a
-municipal geodata infrastructure (GDI) with PostGIS storage, QGIS
-connectivity, OGC web services, a WebGIS, and dashboard-ready data
-products — containerized end to end.
+A working, minimal implementation of a municipal geodata infrastructure (GDI) with PostGIS storage, QGIS connectivity, OGC web services, a WebGIS, and dashboard-ready data products — containerized end to end.
 
 ## Architecture
 
@@ -44,11 +41,11 @@ flowchart LR
 
 Three containers, three architectural layers:
 
-| Container   | Role                                            | Matches CV bullet                              |
+| Container   | Role                                            | Details                                         |
 |-------------|--------------------------------------------------|-------------------------------------------------|
-| `db`        | PostGIS: storage + spatial SQL engine            | "PostGIS-basierter Datenhaltung"                 |
-| `geoserver` | Publishes tables/views as OGC WMS/WFS            | "OGC-Diensten"                                   |
-| `app`       | FastAPI: dashboard API + WebGIS + WFS proxy      | "WebGIS-Nutzung", "dashboardfähige Datenprodukte"|
+| `db`        | PostGIS: storage + spatial SQL engine            | Spatial database engine                         |
+| `geoserver` | Publishes tables/views as OGC WMS/WFS            | OGC web services (WMS/WFS)                      |
+| `app`       | FastAPI: dashboard API + WebGIS + WFS proxy      | API gateway and interactive frontend applications|
 
 QGIS connects **directly to `db`** on `localhost:5432` — no extra layer
 needed, that's the point of exposing PostGIS.
